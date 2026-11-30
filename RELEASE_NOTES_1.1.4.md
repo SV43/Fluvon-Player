@@ -36,6 +36,6 @@
 | Android, телефон | `fluvon-1.1.4-2-android-mobile.apk` |
 | Android TV | `fluvon-1.1.4-2-android-tv.apk` |
 
-Linux и macOS можно добавить в этот же релиз позже. Установщик Windows без подписи Microsoft: SmartScreen может попросить подтверждение.
+Установщик Windows без подписи Microsoft: SmartScreen может попросить подтверждение.
 
 Проблемы — в Issues на GitHub.
