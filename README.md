@@ -1,7 +1,7 @@
 # Fluvon
 
 <p align="center">
-  <img src="docs/brand/macos/app_icon_128.png" alt="Fluvon" width="96" />
+  <img src="macos/app_icon_128.png" alt="Fluvon" width="96" />
 </p>
 
 **Кино и ТВ без рекламы в кадре и без аккаунта**
@@ -14,11 +14,11 @@
 
 | Главная | Меню | LIVE ТВ | Карточка |
 |:---:|:---:|:---:|:---:|
-| ![Главная](docs/screenshots/web/home.jpg) | ![Меню](docs/screenshots/web/menu.jpg) | ![LIVE ТВ](docs/screenshots/web/live-tv.jpg) | ![Карточка](docs/screenshots/web/details.jpg) |
+| ![Главная](screenshots/home-1.1.4.jpg) | ![Меню](screenshots/menu-1.1.4.jpg) | ![LIVE ТВ](screenshots/live-tv-1.1.4.jpg) | ![Карточка](screenshots/details-1.1.4.jpg) |
 
 | Рекомендации | Фильмы | Сериалы | Хочу посмотреть |
 |:---:|:---:|:---:|:---:|
-| ![Рекомендации](docs/screenshots/web/recommended.jpg) | ![Фильмы](docs/screenshots/web/movies.jpg) | ![Сериалы](docs/screenshots/web/series.jpg) | ![Хочу посмотреть](docs/screenshots/web/watchlist.jpg) |
+| ![Рекомендации](screenshots/recommended-1.1.4.jpg) | ![Фильмы](screenshots/movies-1.1.4.jpg) | ![Сериалы](screenshots/series-1.1.4.jpg) | ![Хочу посмотреть](screenshots/watchlist-1.1.4.jpg) |
 
 ## Зачем это нужно
 
