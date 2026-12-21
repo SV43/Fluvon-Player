@@ -1,4 +1,6 @@
 #EXTM3U url-tvg="https://iptvx.one/epg/epg_lite.xml.gz"
-#EXT-X-FLUVON-ALIVE:1/8952
+#EXT-X-FLUVON-ALIVE:2/8952
+#EXTINF:-1 tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-south-tyrol.png" group-title="Aggregator - Rafail1982 / Австрия",Peer TV South Tyrol
+http://iptv.peer.biz/live/peertv-en.m3u8
 #EXTINF:-1 tvg-logo="https://www.peer.biz/peertv-iptv/peer-tv-suedtirol.png" group-title="Aggregator - Rafail1982 / Австрия",Peer TV Sudtirol
 https://iptv.peer.biz/live/peertv.m3u8
